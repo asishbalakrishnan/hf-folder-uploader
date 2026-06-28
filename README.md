@@ -119,6 +119,12 @@ hf-folder-upload ./dataset \
 
 Pattern matching is applied to paths relative to the folder being uploaded.
 
+## Examples
+
+- [Tamil TTS dataset upload](docs/examples/tamil-tts-dataset.md): upload a
+  46k-file, 11.9 GiB Hugging Face dataset, including how to recover from the
+  Hub's 10,000-files-per-directory limit by staging a sharded layout.
+
 ## Python API
 
 ```python
